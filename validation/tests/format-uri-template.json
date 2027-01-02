@@ -220,6 +220,21 @@
                     "valid": false
                 },
                 {
+                    "description": "a leading dot in a variable name is invalid",
+                    "data": "{+.a}",
+                    "valid": false
+                },
+                {
+                    "description": "an underscore in a variable name is valid",
+                    "data": "{foo_bar}",
+                    "valid": true
+                },
+                {
+                    "description": "a hyphen in a variable name is invalid",
+                    "data": "{foo-bar}",
+                    "valid": false
+                },
+                {
                     "description": "a variable name may start with a percent-encoded triplet",
                     "data": "{%41}",
                     "valid": true
